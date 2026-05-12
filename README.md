@@ -1,62 +1,84 @@
-# ASCII-Project
-A Java-based console application developed as part of BCA 2nd Year – Semester 3 coursework at Dezyne Ecole College, Ajmer.
+# ASCII Project
 
-This project displays letters, words, sentences, messages, alphabet ranges, numbers, and special signs in ASCII Art format using Java.
+A simple Java console application developed during BCA 2nd Year (Semester 3) at Dezyne Ecole College, Ajmer.
 
-Project Description
+The project generates stylish ASCII Art for alphabets, words, numbers, sentences, and special symbols using Java programming.
 
-The ASCII Project is a menu-driven console program that converts user input into large ASCII art characters.
-It demonstrates the use of arrays, loops, methods, and user input handling in Java.
+---
 
-Features
+## 📚 About the Project
 
-Letter: Enter a single alphabet and display its ASCII art
+ASCII Project is a menu-based Java program that converts normal text into large ASCII-style characters.  
+It helps in understanding important Java concepts like loops, arrays, methods, and user input handling.
 
-Word: Enter a word and view it in ASCII format
+---
 
-Sentence: Enter a full sentence (supports spaces)
+## 🌟 Main Features
 
-Message: Enter multiple lines until STOP is typed
+- Display ASCII Art for single letters
+- Convert complete words into ASCII patterns
+- Print full sentences with spaces
+- Multi-line message support until `STOP` is entered
+- Generate alphabet ranges like `A-Z`
+- ASCII display for digits `0-9`
+- Supports special symbols such as `@ # $ % & !`
 
-Range: Display ASCII art for a range of alphabets (e.g., A–F)
+---
 
-Numbers: Convert numeric digits (0–9) into ASCII art
+## 💻 Technologies Used
 
-Signs: Display ASCII art for special symbols (# @ % & $ !)
+- Java
+- Core Java Concepts
+- Scanner Class
+- Arrays & Loops
+- Methods and Functions
 
-Technologies Used
+---
 
-Java (Core Java)
+## 📁 Folder Structure
 
-Scanner Class for input handling
-
-Arrays and Loops for ASCII character mapping
-
-Methods for modular programming
-
-Menu-driven program structure
-
-Project Structure
+```bash
 ascii-project/
 │
 ├── ascii.java
 └── README.md
+```
 
-How to Run the Project
-Clone the Repository
-git clone https://github.com/your-username/ascii-project.git
+---
 
-Navigate to the Project Folder
+## ▶️ Steps to Run
+
+### Clone Repository
+
+```bash
+git clone https://github.com/Dikshita1824/ascii-project.git
+```
+
+### Move to Project Directory
+
+```bash
 cd ascii-project
+```
 
-Compile the Program
+### Compile Java File
+
+```bash
 javac ascii.java
+```
 
-Run the Program
+### Execute Program
+
+```bash
 java ascii
+```
 
-Sample Menu
-==== ASCII PROJECT ====
+---
+
+## 📋 Program Menu
+
+```text
+===== ASCII PROJECT =====
+
 1. Letter
 2. Word
 3. Sentence
@@ -64,26 +86,30 @@ Sample Menu
 5. Range
 6. Numbers
 7. Signs
-Enter your choice--
 
-Learning Outcomes
+Enter your choice:
+```
 
-Handling different types of user input in Java
+---
 
-ASCII mapping using arrays
+## 📖 Concepts Learned
 
-Loop-based pattern printing
+- User input handling in Java
+- Pattern printing using loops
+- Array-based character mapping
+- Method creation and reuse
+- Building console-based applications
 
-Writing reusable methods
+---
 
-Developing interactive console-based applications
+## 👩‍💻 Developed By
 
-Author
-
-Dikshita Mittal
-BCA 2nd Year (3rd Semester)
+**Dikshita Mittal**  
+BCA 2nd Year – Semester 3  
 Dezyne Ecole College, Ajmer
 
-License
+---
 
-This project is created for educational purposes only.
+## 📌 Note
+
+This project is made for practice and educational learning purposes.
